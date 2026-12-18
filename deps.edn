@@ -10,8 +10,14 @@
         com.taoensso/sente {:mvn/version "1.16.2"}
         com.taoensso/timbre {:mvn/version "5.1.2"}
         com.taoensso/encore {:mvn/version "3.19.0"}
-        devcards/devcards {:mvn/version "0.2.6"}
-        reagent/reagent {:mvn/version "0.10.0"}
+        devcards/devcards {:mvn/version "0.2.6"
+                           :exclusions [cljsjs/react
+                                        cljsjs/react-dom
+                                        cljsjs/create-react-class]}
+        reagent/reagent {:mvn/version "0.10.0"
+                         :exclusions [cljsjs/react
+                                      cljsjs/react-dom
+                                      cljsjs/create-react-class]}
         clojupyter/clojupyter {:mvn/version "0.3.3-alpha2"
                                :exclusions [hiccup/hiccup]
                                :optional true}

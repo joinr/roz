@@ -80,12 +80,13 @@
       [:link {:href "css/fonts.css" :rel "stylesheet"}]
       [:script {:src "js/mathjax.js" :type "text/javascript"}]]
      [:body
-       [:div#sente-csrf-token {:style {:display "none"} :data-csrf-token (:anti-forgery-token ring-req)}]
-       [:div {:id "app"}
-        [:h2 "oz"]
-        [:p "pay no attention"]]
-       [:div {:class "vg-tooltip" :id "vis-tooltip"}]
-       [:script {:src "js/app.js" :type "text/javascript"}]]]))
+      [:div#sente-csrf-token {:style {:display "none"} :data-csrf-token (:anti-forgery-token ring-req)}]
+      [:div {:id "app"}
+       [:h2 "oz"]
+       [:p "pay no attention"]]
+      [:div {:class "vg-tooltip" :id "vis-tooltip"}]
+      [:script {:src "js/app-libs.js" :type "text/javascript"}]
+      [:script {:src "js/app.js" :type "text/javascript"}]]]))
 
 (defroutes my-routes
   (GET  "/" req (response/content-type

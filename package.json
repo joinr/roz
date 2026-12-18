@@ -16,7 +16,18 @@
     "vega-util": "1.16.0"
   },
   "devDependencies": {
+    "@babel/core": "^7.29.21",
+    "@babel/preset-env": "^7.29.20",
+    "babel-loader": "^10.1.1",
     "create-react-class": "15.6.3",
-    "shadow-cljs": "2.15.8"
+    "shadow-cljs": "2.15.8",
+    "terser-webpack-plugin": "^5.6.1",
+    "webpack": "^5.114.1",
+    "webpack-cli": "^7.3.3"
+  },
+  "scripts": {
+    "build:cljs": "clj -M:shadow-cljs release app",
+    "build:js": "webpack",
+    "build": "npm run build:cljs && npm run build:js"
   }
 }
